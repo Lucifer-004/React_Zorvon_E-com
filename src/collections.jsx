@@ -7,7 +7,7 @@ const data = [
     items: [
       { name: "Casual Shirt", price: "$40", img: "https://imgs.search.brave.com/EN5VU5XOgI6xS_a7Mb6r3yl07861EckEAk3XIKuQXSg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMubXludGFzc2V0/cy5jb20vZHByXzIs/cV82MCx3XzIxMCxj/X2xpbWl0LGZsX3By/b2dyZXNzaXZlL2Fz/c2V0cy9pbWFnZXMv/MTE5MDQxMDgvMjAy/MC83LzE0Lzg2OTIw/M2RjLTIwMGEtNDI4/NC05ZDJkLWEwNmZk/NWVhNTgyZDE1OTQ3/MDc1ODU2MDAtUm9h/ZHN0ZXItTWVuLVNo/aXJ0cy0xMDQxNTk0/NzA3NTgzMzg2LTEu/anBn" },
       { name: "Formal Shirt", price: "$60", img: "https://imgs.search.brave.com/rOQx2dgR-urBpLXpLGwxeSrijHxr2BFkPtlfFYB352Y/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jb2Ji/aXRhbHkuY29tL2Nk/bi9zaG9wL2ZpbGVz/L0ZTTUgxNTNLSEFL/STE4XzEuanBnP3Y9/MTc3MzEyMzM1MyZ3/aWR0aD0xMDgw" },
-      { name: "Printed Shirt", price: "$50", img: "https://imgs.search.brave.com/W9AffKX2dHVbANMhzkH_GQamqWMyRCIOQoojVpsNNvE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9iYW5h/bmFjbHViLmNvLmlu/L2Nkbi9zaG9wL2Zp/bGVzL0JsYWNrU2Ny/aWJibGVQcmludGVk/U2hpcnRfNi5qcGc_/Y3JvcD1jZW50ZXIm/aGVpZ2h0PTE0NDAm/dj0xNzcxNTgyODY2/JndpZHRoPTEwMDA" },
+      { name: "Printed Shirt", price: "$50", img: "https://imgs.search.brave.com/d_lsVu1gmiQGHqgvn68cuPdwy565X-RoprarVX-8yH0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMtamlvY2RuLmFq/aW8uY29tL21lZGlh/cy9zeXNfbWFzdGVy/L3Jvb3QvMjAyMzEx/MTAvNkgwbS82NTRl/NDI0NWFmYTRjZjQx/ZjU4MjI1NzEvYnJp/dGlzaF9jbHViX25h/dnlfYmx1ZV9tZW5f/cHJpbnRlZF9zbGlt/X2ZpdF9zaGlydC5q/cGc" },
       {name: "Chinese shirt", price: "$45" , img:"https://peplosjeans.in/cdn/shop/files/22.png?v=1709533617&width=1080"}
     ]
   },
